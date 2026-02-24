@@ -90,8 +90,9 @@ class MainActivity : AppCompatActivity() {
             }
         }
 
-        checkAndRequestNativePermissions()
-        startCallService()
+        if (checkAndRequestNativePermissions()) {
+            startCallService()
+        }
         webView.loadUrl(mainUrl)
     }
 
@@ -101,6 +102,19 @@ class MainActivity : AppCompatActivity() {
             startForegroundService(intent)
         } else {
             startService(intent)
+        }
+    }
+
+    override fun onRequestPermissionsResult(
+        requestCode: Int,
+        permissions: Array<out String>,
+        grantResults: IntArray
+    ) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+        if (requestCode == PERMISSIONS_REQUEST_CODE) {
+            if (grantResults.isNotEmpty() && grantResults.all { it == PackageManager.PERMISSION_GRANTED }) {
+                startCallService()
+            }
         }
     }
 

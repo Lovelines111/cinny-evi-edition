@@ -1,16 +1,19 @@
 package codes.evi.cinny
 
+import android.Manifest
 import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.Service
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.content.pm.ServiceInfo
 import android.os.Build
 import android.os.IBinder
 import android.os.PowerManager
 import androidx.core.app.NotificationCompat
+import androidx.core.content.ContextCompat
 
 class CallService : Service() {
 
@@ -23,9 +26,14 @@ class CallService : Service() {
         
         val notification = createNotification()
         
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+        // Android 14+ requires RECORD_AUDIO permission to start a "microphone" foreground service
+        val hasPermission = ContextCompat.checkSelfPermission(this, Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q && hasPermission) {
             startForeground(1, notification, ServiceInfo.FOREGROUND_SERVICE_TYPE_MICROPHONE)
         } else {
+            // If no permission, we still start as a normal service (or just foreground without type)
+            // but the microphone won't be available in background. Better than crashing.
             startForeground(1, notification)
         }
 
