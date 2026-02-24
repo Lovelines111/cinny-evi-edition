@@ -2,6 +2,10 @@ package codes.evi.cinny
 
 import android.Manifest
 import android.annotation.SuppressLint
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.app.PendingIntent
+import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.net.http.SslError
@@ -11,6 +15,7 @@ import android.webkit.*
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.app.ActivityCompat
+import androidx.core.app.NotificationCompat
 import androidx.core.content.ContextCompat
 
 class MainActivity : AppCompatActivity() {
@@ -21,7 +26,7 @@ class MainActivity : AppCompatActivity() {
     
     private val PERMISSIONS_REQUEST_CODE = 123
 
-    @SuppressLint("SetJavaScriptEnabled")
+    @SuppressLint("SetJavaScriptEnabled", "JavascriptInterface")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         
@@ -35,10 +40,24 @@ class MainActivity : AppCompatActivity() {
         webSettings.allowFileAccess = true
         webSettings.mediaPlaybackRequiresUserGesture = false
         
-        // Needed for Matrix/Cinny calls
+        // Notification Support
+        webSettings.setSupportMultipleWindows(true)
         webSettings.javaScriptCanOpenWindowsAutomatically = true
+        
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
+            webSettings.mixedContentMode = WebSettings.MIXED_CONTENT_ALWAYS_ALLOW
+            CookieManager.getInstance().setAcceptThirdPartyCookies(webView, true)
+        }
+
+        // Inject Notification Shim
+        webView.addJavascriptInterface(NotificationInterface(this), "AndroidNotification")
 
         webView.webViewClient = object : WebViewClient() {
+            override fun onPageFinished(view: WebView?, url: String?) {
+                super.onPageFinished(view, url)
+                injectNotificationShim()
+            }
+            
             override fun onReceivedError(
                 view: WebView?,
                 request: WebResourceRequest?,
@@ -93,7 +112,103 @@ class MainActivity : AppCompatActivity() {
         if (checkAndRequestNativePermissions()) {
             startCallService()
         }
-        webView.loadUrl(mainUrl)
+        
+        // Handle incoming intent (for deep links)
+        handleIntent(intent)
+    }
+
+    override fun onNewIntent(intent: Intent?) {
+        super.onNewIntent(intent)
+        handleIntent(intent)
+    }
+
+    private fun injectNotificationShim() {
+        val shim = """
+            (function() {
+                function shim() {
+                    const oldNotification = window.Notification;
+                    window.Notification = function(title, options) {
+                        AndroidNotification.show(title, options?.body || '');
+                        return {
+                            close: () => {},
+                            onclick: null,
+                            onerror: null,
+                            onshow: null,
+                            addEventListener: () => {},
+                            removeEventListener: () => {}
+                        };
+                    };
+                    
+                    Object.defineProperty(window.Notification, 'permission', {
+                        get: () => 'granted',
+                        set: () => {},
+                        configurable: true
+                    });
+
+                    window.Notification.requestPermission = function(cb) {
+                        if (cb) cb('granted');
+                        return Promise.resolve('granted');
+                    };
+
+                    // Shim navigator.permissions.query
+                    if (navigator.permissions && navigator.permissions.query) {
+                        const oldQuery = navigator.permissions.query;
+                        navigator.permissions.query = function(parameters) {
+                            if (parameters && parameters.name === 'notifications') {
+                                return Promise.resolve({
+                                    state: 'granted',
+                                    onchange: null,
+                                    addEventListener: () => {},
+                                    removeEventListener: () => {}
+                                });
+                            }
+                            return oldQuery.call(navigator.permissions, parameters);
+                        };
+                    }
+                }
+                shim();
+            })();
+        """.trimIndent()
+        webView.evaluateJavascript(shim, null)
+    }
+
+    class NotificationInterface(private val context: Context) {
+        @JavascriptInterface
+        fun show(title: String, body: String) {
+            val notificationManager = context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+            val channelId = "CinnyNotifications"
+            
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                val channel = NotificationChannel(channelId, "Cinny Messages", NotificationManager.IMPORTANCE_DEFAULT)
+                notificationManager.createNotificationChannel(channel)
+            }
+
+            val intent = Intent(context, MainActivity::class.java).apply {
+                flags = Intent.FLAG_ACTIVITY_SINGLE_TOP
+            }
+            val pendingIntent = PendingIntent.getActivity(context, 0, intent, 
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) PendingIntent.FLAG_IMMUTABLE else 0)
+
+            val notification = NotificationCompat.Builder(context, channelId)
+                .setContentTitle(title)
+                .setContentText(body)
+                .setSmallIcon(android.R.drawable.ic_dialog_info)
+                .setAutoCancel(true)
+                .setContentIntent(pendingIntent)
+                .build()
+
+            notificationManager.notify(System.currentTimeMillis().toInt(), notification)
+        }
+    }
+
+    private fun handleIntent(intent: Intent?) {
+        val appLinkAction = intent?.action
+        val appLinkData = intent?.data
+        if (Intent.ACTION_VIEW == appLinkAction && appLinkData != null) {
+            webView.loadUrl(appLinkData.toString())
+        } else if (webView.url == null) {
+            webView.loadUrl(mainUrl)
+        }
     }
 
     private fun startCallService() {
@@ -119,10 +234,16 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun checkAndRequestNativePermissions(): Boolean {
-        val permissions = arrayOf(
+        val permissions = mutableListOf(
             Manifest.permission.CAMERA,
             Manifest.permission.RECORD_AUDIO
         )
+        
+        // Android 13+ requires explicit permission for notifications
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            permissions.add(Manifest.permission.POST_NOTIFICATIONS)
+        }
+        
         val listPermissionsNeeded = mutableListOf<String>()
         for (p in permissions) {
             if (ContextCompat.checkSelfPermission(this, p) != PackageManager.PERMISSION_GRANTED) {

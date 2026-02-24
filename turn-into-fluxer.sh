@@ -1,0 +1,2 @@
+#!bash
+find . -type f -print0 | xargs -0 sed -i 's/chat.evi.codes/web.fluxer.app/g'

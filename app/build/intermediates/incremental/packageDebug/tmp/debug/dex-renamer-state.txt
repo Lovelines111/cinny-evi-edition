@@ -1,4 +1,4 @@
-#Tue Feb 24 20:21:17 MSK 2026
+#Wed Feb 25 01:14:01 MSK 2026
 base.2=/home/luvelyne/Development/mobile-cinny/app/build/intermediates/dex/debug/mergeProjectDexDebug/5/classes.dex
 path.2=5/classes.dex
 base.1=/home/luvelyne/Development/mobile-cinny/app/build/intermediates/dex/debug/mergeProjectDexDebug/0/classes.dex

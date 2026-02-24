@@ -32,134 +32,180 @@
 18    <uses-permission android:name="android.permission.WAKE_LOCK" />
 18-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:11:5-68
 18-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:11:22-65
-19
-20    <permission
-20-->[androidx.core:core:1.12.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/a6bcd967bfa3fa84f460819d498f972e/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
-21        android:name="codes.evi.cinny.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-21-->[androidx.core:core:1.12.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/a6bcd967bfa3fa84f460819d498f972e/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
-22        android:protectionLevel="signature" />
-22-->[androidx.core:core:1.12.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/a6bcd967bfa3fa84f460819d498f972e/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
-23
-24    <uses-permission android:name="codes.evi.cinny.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-24-->[androidx.core:core:1.12.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/a6bcd967bfa3fa84f460819d498f972e/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
-24-->[androidx.core:core:1.12.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/a6bcd967bfa3fa84f460819d498f972e/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
-25
-26    <application
-26-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:13:5-36:19
-27        android:allowBackup="true"
-27-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:14:9-35
-28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-28-->[androidx.core:core:1.12.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/a6bcd967bfa3fa84f460819d498f972e/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
-29        android:debuggable="true"
-30        android:extractNativeLibs="false"
-31        android:icon="@mipmap/ic_launcher"
-31-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:15:9-43
-32        android:label="@string/app_name"
-32-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:16:9-41
-33        android:roundIcon="@mipmap/ic_launcher_round"
-33-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:17:9-54
-34        android:supportsRtl="true"
-34-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:18:9-35
-35        android:theme="@style/Theme.AppCompat.NoActionBar"
-35-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:19:9-59
-36        android:usesCleartextTraffic="true" >
-36-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:20:9-44
-37        <activity
-37-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:21:9-29:20
-38            android:name="codes.evi.cinny.MainActivity"
-38-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:22:13-41
-39            android:configChanges="orientation|screenSize|keyboardHidden"
-39-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:24:13-74
-40            android:exported="true" >
-40-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:23:13-36
-41            <intent-filter>
-41-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:25:13-28:29
-42                <action android:name="android.intent.action.MAIN" />
-42-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:26:17-69
-42-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:26:25-66
-43
-44                <category android:name="android.intent.category.LAUNCHER" />
-44-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:27:17-77
-44-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:27:27-74
-45            </intent-filter>
-46        </activity>
+19    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+19-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:12:5-77
+19-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:12:22-74
+20
+21    <permission
+21-->[androidx.core:core:1.12.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/a6bcd967bfa3fa84f460819d498f972e/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+22        android:name="codes.evi.cinny.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+22-->[androidx.core:core:1.12.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/a6bcd967bfa3fa84f460819d498f972e/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+23        android:protectionLevel="signature" />
+23-->[androidx.core:core:1.12.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/a6bcd967bfa3fa84f460819d498f972e/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+24
+25    <uses-permission android:name="codes.evi.cinny.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+25-->[androidx.core:core:1.12.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/a6bcd967bfa3fa84f460819d498f972e/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+25-->[androidx.core:core:1.12.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/a6bcd967bfa3fa84f460819d498f972e/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+26
+27    <application
+27-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:14:5-52:19
+28        android:allowBackup="true"
+28-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:15:9-35
+29        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+29-->[androidx.core:core:1.12.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/a6bcd967bfa3fa84f460819d498f972e/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+30        android:debuggable="true"
+31        android:extractNativeLibs="false"
+32        android:icon="@mipmap/ic_launcher"
+32-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:16:9-43
+33        android:label="@string/app_name"
+33-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:17:9-41
+34        android:roundIcon="@mipmap/ic_launcher_round"
+34-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:18:9-54
+35        android:supportsRtl="true"
+35-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:19:9-35
+36        android:theme="@style/Theme.AppCompat.NoActionBar"
+36-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:20:9-59
+37        android:usesCleartextTraffic="true" >
+37-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:21:9-44
+38        <activity
+38-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:22:9-45:20
+39            android:name="codes.evi.cinny.MainActivity"
+39-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:23:13-41
+40            android:configChanges="orientation|screenSize|keyboardHidden"
+40-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:25:13-74
+41            android:exported="true" >
+41-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:24:13-36
+42            <intent-filter>
+42-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:26:13-29:29
+43                <action android:name="android.intent.action.MAIN" />
+43-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:27:17-69
+43-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:27:25-66
+44
+45                <category android:name="android.intent.category.LAUNCHER" />
+45-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:28:17-77
+45-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:28:27-74
+46            </intent-filter>
 47
-48        <service
-48-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:31:9-35:58
-49            android:name="codes.evi.cinny.CallService"
-49-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:32:13-40
-50            android:enabled="true"
-50-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:33:13-35
-51            android:exported="false"
-51-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:34:13-37
-52            android:foregroundServiceType="microphone" />
-52-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:35:13-55
-53
-54        <provider
-54-->[androidx.emoji2:emoji2:1.2.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/7373b5dd0deb9a05dc3928b6816cccc9/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
-55            android:name="androidx.startup.InitializationProvider"
-55-->[androidx.emoji2:emoji2:1.2.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/7373b5dd0deb9a05dc3928b6816cccc9/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
-56            android:authorities="codes.evi.cinny.androidx-startup"
-56-->[androidx.emoji2:emoji2:1.2.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/7373b5dd0deb9a05dc3928b6816cccc9/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
-57            android:exported="false" >
-57-->[androidx.emoji2:emoji2:1.2.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/7373b5dd0deb9a05dc3928b6816cccc9/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
-58            <meta-data
-58-->[androidx.emoji2:emoji2:1.2.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/7373b5dd0deb9a05dc3928b6816cccc9/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
-59                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-59-->[androidx.emoji2:emoji2:1.2.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/7373b5dd0deb9a05dc3928b6816cccc9/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
-60                android:value="androidx.startup" />
-60-->[androidx.emoji2:emoji2:1.2.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/7373b5dd0deb9a05dc3928b6816cccc9/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
-61            <meta-data
-61-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/luvelyne/.gradle/caches/8.14.4/transforms/c1b96009d0eb47180a7f5c2c5f756333/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:29:13-31:52
-62                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-62-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/luvelyne/.gradle/caches/8.14.4/transforms/c1b96009d0eb47180a7f5c2c5f756333/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:30:17-78
-63                android:value="androidx.startup" />
-63-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/luvelyne/.gradle/caches/8.14.4/transforms/c1b96009d0eb47180a7f5c2c5f756333/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:31:17-49
-64            <meta-data
-64-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
-65                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-65-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
-66                android:value="androidx.startup" />
-66-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
-67        </provider>
-68
-69        <receiver
-69-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
-70            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-70-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
-71            android:directBootAware="false"
-71-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
-72            android:enabled="true"
-72-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
-73            android:exported="true"
-73-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
-74            android:permission="android.permission.DUMP" >
-74-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
-75            <intent-filter>
-75-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
-76                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-76-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
-76-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
-77            </intent-filter>
-78            <intent-filter>
-78-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
-79                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-79-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
-79-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
-80            </intent-filter>
-81            <intent-filter>
-81-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
-82                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-82-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
-82-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
-83            </intent-filter>
-84            <intent-filter>
-84-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
-85                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-85-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
-85-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
-86            </intent-filter>
-87        </receiver>
-88    </application>
-89
-90</manifest>
+48            <!-- Deep linking for Cinny -->
+49            <intent-filter android:autoVerify="true" >
+49-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:32:13-37:29
+49-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:32:28-53
+50                <action android:name="android.intent.action.VIEW" />
+50-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:33:17-69
+50-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:33:25-66
+51
+52                <category android:name="android.intent.category.DEFAULT" />
+52-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:34:17-76
+52-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:34:27-73
+53                <category android:name="android.intent.category.BROWSABLE" />
+53-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:35:17-78
+53-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:35:27-75
+54
+55                <data
+55-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:36:17-78
+56                    android:host="chat.evi.codes"
+56-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:36:46-75
+57                    android:scheme="https" />
+57-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:36:23-45
+58            </intent-filter>
+59            <intent-filter>
+59-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:39:13-44:29
+60                <action android:name="android.intent.action.VIEW" />
+60-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:33:17-69
+60-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:33:25-66
+61
+62                <category android:name="android.intent.category.DEFAULT" />
+62-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:34:17-76
+62-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:34:27-73
+63                <category android:name="android.intent.category.BROWSABLE" />
+63-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:35:17-78
+63-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:35:27-75
+64
+65                <data
+65-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:36:17-78
+66                    android:host="192.168.1.55"
+66-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:36:46-75
+67                    android:scheme="https" />
+67-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:36:23-45
+68            </intent-filter>
+69        </activity>
+70
+71        <service
+71-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:47:9-51:58
+72            android:name="codes.evi.cinny.CallService"
+72-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:48:13-40
+73            android:enabled="true"
+73-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:49:13-35
+74            android:exported="false"
+74-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:50:13-37
+75            android:foregroundServiceType="microphone" />
+75-->/home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:51:13-55
+76
+77        <provider
+77-->[androidx.emoji2:emoji2:1.2.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/7373b5dd0deb9a05dc3928b6816cccc9/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+78            android:name="androidx.startup.InitializationProvider"
+78-->[androidx.emoji2:emoji2:1.2.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/7373b5dd0deb9a05dc3928b6816cccc9/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+79            android:authorities="codes.evi.cinny.androidx-startup"
+79-->[androidx.emoji2:emoji2:1.2.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/7373b5dd0deb9a05dc3928b6816cccc9/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+80            android:exported="false" >
+80-->[androidx.emoji2:emoji2:1.2.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/7373b5dd0deb9a05dc3928b6816cccc9/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+81            <meta-data
+81-->[androidx.emoji2:emoji2:1.2.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/7373b5dd0deb9a05dc3928b6816cccc9/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+82                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+82-->[androidx.emoji2:emoji2:1.2.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/7373b5dd0deb9a05dc3928b6816cccc9/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+83                android:value="androidx.startup" />
+83-->[androidx.emoji2:emoji2:1.2.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/7373b5dd0deb9a05dc3928b6816cccc9/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+84            <meta-data
+84-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/luvelyne/.gradle/caches/8.14.4/transforms/c1b96009d0eb47180a7f5c2c5f756333/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:29:13-31:52
+85                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+85-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/luvelyne/.gradle/caches/8.14.4/transforms/c1b96009d0eb47180a7f5c2c5f756333/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:30:17-78
+86                android:value="androidx.startup" />
+86-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/luvelyne/.gradle/caches/8.14.4/transforms/c1b96009d0eb47180a7f5c2c5f756333/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:31:17-49
+87            <meta-data
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+88                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+89                android:value="androidx.startup" />
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+90        </provider>
+91
+92        <receiver
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+93            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+94            android:directBootAware="false"
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+95            android:enabled="true"
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+96            android:exported="true"
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+97            android:permission="android.permission.DUMP" >
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+98            <intent-filter>
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+99                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+100            </intent-filter>
+101            <intent-filter>
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+102                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+103            </intent-filter>
+104            <intent-filter>
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+105                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+106            </intent-filter>
+107            <intent-filter>
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+108                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/78c86521a741170336d7375d476114d8/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+109            </intent-filter>
+110        </receiver>
+111    </application>
+112
+113</manifest>

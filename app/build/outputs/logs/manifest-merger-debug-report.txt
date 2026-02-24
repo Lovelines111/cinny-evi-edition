@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:2:1-38:12
-INJECTED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:2:1-38:12
-INJECTED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:2:1-38:12
-INJECTED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:2:1-38:12
+ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:2:1-54:12
+INJECTED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:2:1-54:12
+INJECTED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:2:1-54:12
+INJECTED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:2:1-54:12
 MERGED from [com.google.android.material:material:1.11.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/7ef2119135691dbd1f68b1cf8454d9a3/transformed/material-1.11.0/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/luvelyne/.gradle/caches/8.14.4/transforms/8447a5fe8695472ad67fdab89828cf0b/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
 MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/luvelyne/.gradle/caches/8.14.4/transforms/7125201a48fd5c969630fda9c2f9f5db/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
@@ -86,9 +86,13 @@ uses-permission#android.permission.WAKE_LOCK
 ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:11:5-68
 	android:name
 		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:11:22-65
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:12:5-77
+	android:name
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:12:22-74
 application
-ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:13:5-36:19
-INJECTED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:13:5-36:19
+ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:14:5-52:19
+INJECTED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:14:5-52:19
 MERGED from [com.google.android.material:material:1.11.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/7ef2119135691dbd1f68b1cf8454d9a3/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.11.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/7ef2119135691dbd1f68b1cf8454d9a3/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/luvelyne/.gradle/caches/8.14.4/transforms/8447a5fe8695472ad67fdab89828cf0b/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
@@ -110,47 +114,71 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] /home/luvelyne/.gradle/cach
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.12.0] /home/luvelyne/.gradle/caches/8.14.4/transforms/a6bcd967bfa3fa84f460819d498f972e/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:18:9-35
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:19:9-35
 	android:label
-		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:16:9-41
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:17:9-41
 	android:roundIcon
-		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:17:9-54
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:18:9-54
 	android:icon
-		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:15:9-43
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:16:9-43
 	android:allowBackup
-		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:14:9-35
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:15:9-35
 	android:theme
-		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:19:9-59
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:20:9-59
 	android:usesCleartextTraffic
-		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:20:9-44
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:21:9-44
 activity#codes.evi.cinny.MainActivity
-ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:21:9-29:20
+ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:22:9-45:20
 	android:exported
-		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:23:13-36
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:24:13-36
 	android:configChanges
-		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:24:13-74
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:25:13-74
 	android:name
-		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:22:13-41
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:23:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:25:13-28:29
+ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:26:13-29:29
 action#android.intent.action.MAIN
-ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:26:17-69
+ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:27:17-69
 	android:name
-		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:26:25-66
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:27:25-66
 category#android.intent.category.LAUNCHER
-ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:27:17-77
+ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:28:17-77
 	android:name
-		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:27:27-74
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:28:27-74
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:chat.evi.codes+data:scheme:https
+ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:32:13-37:29
+	android:autoVerify
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:32:28-53
+action#android.intent.action.VIEW
+ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:33:17-69
+	android:name
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:33:25-66
+category#android.intent.category.DEFAULT
+ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:34:17-76
+	android:name
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:34:27-73
+category#android.intent.category.BROWSABLE
+ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:35:17-78
+	android:name
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:35:27-75
+data
+ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:36:17-78
+	android:host
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:36:46-75
+	android:scheme
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:36:23-45
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:192.168.1.55+data:scheme:https
+ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:39:13-44:29
 service#codes.evi.cinny.CallService
-ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:31:9-35:58
+ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:47:9-51:58
 	android:enabled
-		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:33:13-35
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:49:13-35
 	android:exported
-		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:34:13-37
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:50:13-37
 	android:foregroundServiceType
-		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:35:13-55
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:51:13-55
 	android:name
-		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:32:13-40
+		ADDED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml:48:13-40
 uses-sdk
 INJECTED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /home/luvelyne/Development/mobile-cinny/app/src/main/AndroidManifest.xml
