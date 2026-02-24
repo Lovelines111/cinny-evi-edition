@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "codes.evi.cinny.app-merged_res-32:/drawable_ic_launcher_background.xml.flat",
+        "source": "codes.evi.cinny.app-main-34:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "codes.evi.cinny.app-merged_res-32:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "codes.evi.cinny.app-main-34:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "codes.evi.cinny.app-merged_res-32:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "codes.evi.cinny.app-main-34:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "codes.evi.cinny.app-merged_res-32:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "codes.evi.cinny.app-main-34:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]
